@@ -24,13 +24,16 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#232323",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "dark" : {
+            "image": "./assets/images/splash-icon-dark.png",
+            "backgroundColor": "#232323"
+          },
+          "imageWidth": 200
         }
       ]
     ],
